@@ -1,0 +1,3 @@
+Godot-4.6-Projekt der Gladiatoren-Arena.
+Modelle: ../../play/gladiator/models/*.glb nach models/ kopieren, dann in Godot 4.6 öffnen.
+Web-Export (Preset "Web", ohne Threads) nach play/gladiator-godot/.
